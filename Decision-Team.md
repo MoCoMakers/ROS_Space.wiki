@@ -1,0 +1,2 @@
+https://en.wikipedia.org/wiki/Risk_aversion_(psychology)
+
