@@ -14,3 +14,9 @@ This force however will differ slight depending whether the foot is accelerating
 Click the different page at the bottom of this webpage to discovery much about the dynamics of the Valkyrie robot.
 
 www.researchgate.net/figure/270911389_fig19_Figure-1-NASA-JSC's-Valkyrie-Humanoid-Robot-Valkyrie-has-44-actuated-degrees-of-freedom
+
+What's joint impedance/
+
+It is how stiff the joint is. The Valkyrie's elastic joint prover less jerky motion. This should make it abetter jumper.
+
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3649129/
