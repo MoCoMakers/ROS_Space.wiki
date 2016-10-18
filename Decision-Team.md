@@ -10,4 +10,6 @@ Also, we should look at a state machine model for the 2nd qualifying task. I am 
 
 One thing I noticed in stage two was they may change the friction coefficient ( of what the floor), size and dimensions, etc. of final arena. Not clear if this is also to be done for the qualifying run.
 
-External References - [http://manufacturingscience.asmedigitalcollection.asme.org/article.aspx?articleid=1446831](http://manufacturingscience.asmedigitalcollection.asme.org/article.aspx?articleid=1446831)
+External References - 
+
+[Optimal Continuous Path Planning for Seven-Degrees-of-Freedom Robots](http://manufacturingscience.asmedigitalcollection.asme.org/article.aspx?articleid=1446831)
