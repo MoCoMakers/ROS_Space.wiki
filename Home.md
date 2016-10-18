@@ -4,3 +4,4 @@ The RULES:
 Pages:
 * [Getting Started](Getting Started) 
 * [Decision Team](Decision Team)
+* [Motion Capture](Motion Capture)
