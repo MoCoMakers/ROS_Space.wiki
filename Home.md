@@ -6,3 +6,4 @@ Pages:
 * [Decision Team](Decision Team)
 * [Motion Team](Motion Team)
 * [Motion Capture](Motion Capture)
+* [Database Structure](Database Structure)
