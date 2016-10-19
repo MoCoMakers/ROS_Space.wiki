@@ -1,5 +1,35 @@
-Ideas:
+Notes:
 
+It appears that the Atlas and hopefully the our version of the Valkrie.
+Moves the joints independently through a PID controller.
+
+Here the definition of PID https://en.wikipedia.org/wiki/PID_controller
+
+PID stands for proportional, integral and differential errors.
+PID are constants feed to a controller that the controller uses to the joint
+to a position that eliminates the error.
+P is current error, I is previous error, and d is expected future error
+based on the trend of error.
+
+Reading demo.py that I showed the group that makes the Atlas robot walk and
+move it arms. The joints current (P) errors are set to some value and the I
+(past) and D (future) errors as set to zero.
+
+The competition robot, Valkryie, may use a similar PID controller or some
+other controller algorithm. I'm hoping it is similar as the IHMC group did
+both Valkryie and the Atlas controllers.
+
+I am assuming the kp_position array which has 29 values corresponds to the
+29 joints in the Atlas robot. When I set all the values to zero the robot
+collapses in a heap.
+
+I am now setting one value, at a time, to zero and seeing what effect I hope
+to know which array indexes control which joints.
+
+Tuning PID controllers by hand is an art form and timecomsumimg. It is
+better for all but simple systems to write an automated PID tuner.
+
+Ideas:
 
 Please feel free to explore each joint actuator works.
 
