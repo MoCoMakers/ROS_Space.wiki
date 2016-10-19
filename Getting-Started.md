@@ -78,4 +78,27 @@ Better yet, lets add a human controlled player that our R5 can chase through a s
 
 After we make it to the final round we can develop cheap stick accelerometers to sell on Kick starter that would  allow home users to control virtual R5s to do the three final competition task nd train our virtual R5 to run the course in optimal time.
 
+I'd like the team/person to install and run the two below tutorials. Which is what I have demoed so far.
+
+http://gazebosim.org/tutorials?tut=drcsim_switch_modes&cat=
+
+http://gazebosim.org/tutorials?tut=drcsim_switch_modes&cat=
+
+Then I'd like you to create the above stacks programmatically from data stored in a database. I tried to modify the demo.py program and run it. I couldn't because its components where not being put into the right folders or possible the some script or configuration script did run.
+
+I'd like a system that allows a team to edit a file name it something different and hit run.
+
+You can open separate shells and roslaunch a simulation or rosrun a node. We can even build a shell script to launch multiple terminals to execute at once.
+
+I want to have a python driver that queries a database and could run many simulations at once, store the result logs and computed scores. Then we could have a recurse algorithm runs thousands/millions of combinations and permutation of solutions automatically.
+
+The basic database and schema are attached.
+
+see:
+
+http://stackoverflow.com/questions/4256107/running-bash-commands-in-python
+
+http://stackoverflow.com/questions/7152340/using-python-subprocess-call-to-invoke-python-script
+
+
 Lets blow NASA away !
