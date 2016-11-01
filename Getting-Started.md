@@ -104,4 +104,7 @@ Team composition requirements:
 
 https://ninesights.ninesigma.com/documents/portlet_file_entry/15108047/Challenge+Eligibility+Checklist+FNL.pdf/0ee9e330-0d3a-4865-997c-e5d3acaab304
 
+The competitor Packet:
+https://ninesights.ninesigma.com/documents/15108047/0/Competitor+Packet/d057db6e-ebd9-4b51-a3ea-1cbf71b932d3?utm_source=SilverpopMailing&utm_medium=email&utm_campaign=NASA%20SRC%20-%20Competitor%20Packets%20(1)&utm_content=&spMailingID=26924605&spUserID=MzgwNjkyMjA1MzEwS0&spJobID=905217206&spReportId=OTA1MjE3MjA2S0
+
 Lets blow NASA away !
