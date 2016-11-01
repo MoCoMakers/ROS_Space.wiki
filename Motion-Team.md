@@ -50,3 +50,5 @@ What's joint impedance/
 It is how stiff the joint is. The Valkyrie's elastic joint prover less jerky motion. This should make it abetter jumper.
 
 https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3649129/
+
+A Genetic Walker: http://rednuht.org/genetic_walkers/
