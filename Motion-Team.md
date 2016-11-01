@@ -63,5 +63,14 @@ Install Mar eclipse. I install Mars 2
 Then - https://ihmcrobotics.github.io/documentation/00-quickstart/00-quickstart/
 
 This may not be what NASA delivers in the package but you can get familar with the IHMC
-Va
-lkyrie behaviors which will be accessible from a ros/gazebo interface
+
+Valkyrie behaviors which will be accessible from a ros/gazebo interface
+
+**This is the the api between the ihmc SCS and ROS/gazebo.**
+
+It also explains the catkin work space build process.
+
+https://github.com/ihmcrobotics/ihmc-ros-control
+
+Peter got an error though from a missing effort controller configuration file.
+
