@@ -100,5 +100,8 @@ http://stackoverflow.com/questions/4256107/running-bash-commands-in-python
 
 http://stackoverflow.com/questions/7152340/using-python-subprocess-call-to-invoke-python-script
 
+Team composition requirements:
+
+https://ninesights.ninesigma.com/documents/portlet_file_entry/15108047/Challenge+Eligibility+Checklist+FNL.pdf/0ee9e330-0d3a-4865-997c-e5d3acaab304
 
 Lets blow NASA away !
