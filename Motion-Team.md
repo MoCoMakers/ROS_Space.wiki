@@ -75,3 +75,5 @@ https://github.com/ihmcrobotics/ihmc-ros-control
 Peter got an error though from a missing effort controller configuration file.
 
 Can we build off of this? https://www.youtube.com/watch?v=yci5FuI1ovk&feature=youtu.be
+
+http://www.instructables.com/id/Hooking-up-a-Kinect-to-your-Computer-Using-Ubuntu/?ALLSTEPS
