@@ -52,3 +52,16 @@ It is how stiff the joint is. The Valkyrie's elastic joint prover less jerky mot
 https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3649129/
 
 A Genetic Walker: http://rednuht.org/genetic_walkers/
+
+
+**To run the IHMC Valkyrie simulator**
+
+install java 8 http://ubuntuhandbook.org/index.php/2015/01/install-openjdk-8-ubuntu-14-04-12-04-lts/
+
+Install Mar eclipse. I install Mars 2
+
+Then - https://ihmcrobotics.github.io/documentation/00-quickstart/00-quickstart/
+
+This may not be what NASA delivers in the package but you can get familar with the IHMC
+Va
+lkyrie behaviors which will be accessible from a ros/gazebo interface
