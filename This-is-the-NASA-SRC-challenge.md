@@ -13,3 +13,7 @@ There s only one 'd' in gradle.
 try: "roslaunch ihmc_valkyrie_ros valkyrie_warmup_gradle_cache.launch" instead it work for me.
 osrun command not found error 
 Also I running the test script got a Controller Spawner error and later got a "rosrun command not found" when the launch file trying to run walk_test.py
+
+try "sudo apt-get install ros-indigo-rosbash" to fix the rosrun problem.
+
+Still lots of error when trying to run task2
