@@ -7,3 +7,6 @@ If we can't afford $600 for the Oculus Rift here is a VR version that works with
 https://developers.google.com/vr/
 
 Python wrapper - https://github.com/wwwtyro/python-ovrsdk
+
+Tutorial for python opencv use of robot vision camera. http://wiki.ros.org/cv_bridge/Tutorials/ConvertingBetweenROSImagesAndOpenCVImagesPython
+I modified this code with ros_video.py
