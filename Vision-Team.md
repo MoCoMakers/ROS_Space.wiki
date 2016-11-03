@@ -25,3 +25,14 @@ This is a sample of calculating distance to a know object. We shouldn't have use
 
 http://www.pyimagesearch.com/2015/01/19/cind-distance-camera-objectmarker-using-python-opencv/
 
+Interesting OpenCV concepts to explore:
+
+simple blob to make a mask<br>
+goodFeaturesToTrack to initialize a point-based tracker of an object.
+
+HoughLinesP - find line segments - as in perspective lines
+
+http://docs.opencv.org/2.4/modules/features2d/doc/common_interfaces_of_feature_detectors.html?highlight=featuredetector#FeatureDetector%20:%20public%20Algorithm
+
+FREAK - http://docs.opencv.org/2.4/modules/features2d/doc/common_interfaces_of_feature_detectors.html?highlight=featuredetector#FeatureDetector%20:%20public%20Algorithm
+
