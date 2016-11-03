@@ -1,3 +1,9 @@
+Just uploaded new ros_video.py 11/4/16 2:29pm
+This works with srcsim. Launch it after running "roslaunch srcsim qual1.launch extra_gazebo_args:="-r" init:="true"" in separate terminal.
+
+Right now it just sends a start command to the simunator. You can see the big screen turn white
+ and then each led come on and off. The simplest way to detect the led is to save the last video frame and compare the current one. The difference will be the led area. Then we need to get a depth. Someone start working on the laser scan/point cloud.
+
 Got ros-video.py running with srcsim competion code. see these changes needed.
 Got ros_video.py working with quail1.launch task1. You need to change multisense_sl to multisense in the topic name.
 run "rostopic list" to find all available topics. run "rostopic find <topic_name>" (ie. rostopic find multisense/camera/left/image_raw) to find info on message.
