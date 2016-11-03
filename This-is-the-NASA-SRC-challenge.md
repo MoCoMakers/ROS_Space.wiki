@@ -16,4 +16,6 @@ Also I running the test script got a Controller Spawner error and later got a "r
 
 try "sudo apt-get install ros-indigo-rosbash" to fix the rosrun problem.
 
-Still lots of error when trying to run task2
+Still lots of errors when trying to run task2
+Got ros_video.py working with quail1.launch task1. You need to change multisense_sl to multisense in the topic name.
+run "rostopic list" to find all available topics. run "rostopic find <topic_name>" (ie. rostopic find multisense/camera/left/image_raw) to find info on message.
