@@ -61,7 +61,8 @@ Here are other tasks we need done now. Please step up and choose one.
 
 1) Decipher the format of the multisense_sl/camera/left/image_raw message stream so we can subscribe to it and feed it into out opencv code that find LED color and position.
 
-2) Learn how to build models for the simultor. We need a LED grid model, a door open button model and door model.
+2) Learn how to build models for the simuator. We need a LED grid model, a door open button model and door model.
+Here is a good tutorial on the ros gazebo sturucture http://gazebosim.org/tutorials/?tut=ros_control
 
 3) Start exploring and reading up on Gazebo  world psychics and atlas model properties.
 
