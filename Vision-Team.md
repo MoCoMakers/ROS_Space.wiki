@@ -10,3 +10,8 @@ Python wrapper - https://github.com/wwwtyro/python-ovrsdk
 
 Tutorial for python opencv use of robot vision camera. http://wiki.ros.org/cv_bridge/Tutorials/ConvertingBetweenROSImagesAndOpenCVImagesPython
 I modified this code with ros_video.py
+
+This is a sample of calculating distance to a know object. We shouldn't have use it, because the mutlisense_sl camera is suppose to have a pixel depth video topic
+
+http://www.pyimagesearch.com/2015/01/19/cind-distance-camera-objectmarker-using-python-opencv/
+
