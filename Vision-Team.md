@@ -1,3 +1,6 @@
+Started on lidar code. Have some laserscan data but it all infinite ranges and intensity of 1.0. Once it is working here are a bunch of filters for it.
+http://wiki.ros.org/laser_filters
+
 Just uploaded new ros_video.py 11/4/16 2:29pm
 This works with srcsim. Launch it after running "roslaunch srcsim qual1.launch extra_gazebo_args:="-r" init:="true"" in separate terminal.
 
