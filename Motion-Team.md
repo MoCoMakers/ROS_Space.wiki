@@ -1,4 +1,4 @@
-Notes:
+Having troubling get the new code for task 2 to function properly. Please someone jump in to get it to work. I think we are only a few days from finishing task 1.
 
 It appears that the Atlas and hopefully the our version of the Valkrie.
 Moves the joints independently through a PID controller.
