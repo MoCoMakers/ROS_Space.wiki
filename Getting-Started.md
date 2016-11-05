@@ -17,6 +17,13 @@ will entail:
 
 What to do first?
 
+GO here to setup competion system and red tutorials on the first two tasks.
+
+https://bitbucket.org/osrf/srcsim/wiki/tutorials?
+
+The stuff below is old load the code will mess up the current SRCsim system.
+
+**************************************************************************************
 Follow the setup and tutorials here. https://bitbucket.org/osrf/srcsim/wiki/tutorials
 
 Call me to talk about what task you want to work on. Since it is a competition. I'm not putting any more code up here until we get a secure wiki. I send you task 1 sample code to help you get used to publishing and subscribing to ros topics, opencv machine vision, etc. The latest file is call depth.py which correctly detects the color and pixel position of the center of the lit leds. 
