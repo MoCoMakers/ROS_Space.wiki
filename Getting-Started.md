@@ -17,6 +17,14 @@ will entail:
 
 What to do first?
 
+Follow the setup and tutorials here. https://bitbucket.org/osrf/srcsim/wiki/tutorials
+
+Call me to talk about what task you want to work on. Since it is a competition. I'm not putting any more code up here until we get a secure wiki. I send you task 1 sample code to help you get used to publishing and subscribing to ros topics, opencv machine vision, etc. The latest file is call depth.py which correctly detects the color and pixel position of the center of the lit leds. 
+
+Gowtham, the new guy from Uzmd will be taking the disparity data for the frame an returning a pixel depth value. He will then write the transfor algorithm to convert that value and the x,y pixel location into a 3D cartesian coordinate with the robot head being the origin.
+
+Every below is old. Kept for reference for later enhancements.
+ tohead cente
 1) Install Ubuntu 14.04
 Here what I did: http://www.everydaylinuxuser.com/2014/05/install-ubuntu-1404-alongside-windows.html
 
