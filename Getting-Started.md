@@ -19,7 +19,7 @@ What to do first?
 Here is a good diagram of the ROS Gazebo system - http://gazebosim.org/tutorials/?tut=ros_control
 GO here to setup competion system and red tutorials on the first two tasks.
 
-https://bitbucket.org/osrf/srcsim/wiki/tutorials?
+https://bitbucket.org/osrf/srcsim/wiki/tutorials?   *** note word is this only runs on 4+ core machines
 
 The stuff below is old load the code will mess up the current SRCsim system.
 
